@@ -1,0 +1,9 @@
+.DS_Store
+*.iso
+*.qcow2
+*.utm/
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
